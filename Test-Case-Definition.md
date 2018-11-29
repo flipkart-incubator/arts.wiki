@@ -1,2 +1,0 @@
-* Indirect Inputs
-* Observations
