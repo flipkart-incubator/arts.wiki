@@ -1,3 +1,6 @@
 * Indirect Inputs
-  Elastic Search
+  * Http Indirect Input
+  * Elastic Search
 * Observation
+  * Http Observation
+  * Elastic Search
