@@ -1,5 +1,5 @@
 * Indirect Inputs
-  * Http Indirect Input
+  * [Http Indirect Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Http-Indirect-Input)
   * Elastic Search
 * Observation
   * Http Observation
