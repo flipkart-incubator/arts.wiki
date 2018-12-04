@@ -8,6 +8,7 @@
   * Kafka
   * RMQ
   * Mysql
+  * Hbase
 * Observation
   * Http Observation
   * Elastic Search
@@ -15,3 +16,4 @@
   * Kafka
   * RMQ
   * Mysql
+  * Hbase
