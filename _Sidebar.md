@@ -1,10 +1,18 @@
 * Testing Philosophy
 * [Set up](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Usability)
+* Defining a Test
 * Indirect Inputs
   * [Http Indirect Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Http-Indirect-Input)
   * Elastic Search
-  * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
+  * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-
+Observation)
+  * Kafka
+  * RMQ
+  * Mysql
 * Observation
   * Http Observation
   * Elastic Search
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
+  * Kafka
+  * RMQ
+  * Mysql
