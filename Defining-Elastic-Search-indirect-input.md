@@ -4,15 +4,15 @@ The page describes the data that you will be loading into elastic search.
      "name": "elasticSearchIndirectInput",
      "connectionInfo": {
        "clusterName": "name", // name of the cluster
-       "host": "host IP",    // localhost or stageIP
+       "host": "host IP",    // stageIP
        "connectionType": "REMOTE"
      },
      "documentsOfIndexAndType": [
        {
-         "suffixOfindex": "1",  // prefixes with regression_<suffixOfindex>
-         "type": "listing",
-         "routingKey": "seller_id", // optional
-         "mappingFile": "src/main/resources/listing_index_mapping.json", 
+         "suffixOfindex": " suffix ",  // prefixes with regression_<suffixOfindex>
+         "type": " type name",
+         "routingKey": " key ", // optional
+         "mappingFile": "file.json", //relative path 
          "documents": [
            {
     	         //document structure
