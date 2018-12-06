@@ -1,6 +1,6 @@
 * Testing Philosophy
 * [Set up](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Usability)
-* Defining a Test
+* [Defining a Test Specification](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Test-Specification)
 * Indirect Inputs
   * [Http Indirect Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Http-Indirect-Input)
   * Elastic Search
