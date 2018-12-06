@@ -3,7 +3,7 @@
 * [Defining a Test Specification](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Test-Specification)
 * Indirect Inputs
   * [Http Indirect Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Http-Indirect-Input)
-  * Elastic Search(https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-indirect-input)
+  * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-indirect-input)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
   * RMQ
