@@ -11,7 +11,7 @@
   * Hbase
 * Observation
   * Http Observation
-  * Elastic Search
+  * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-Observation)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
   * RMQ
