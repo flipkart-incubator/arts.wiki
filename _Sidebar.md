@@ -10,10 +10,11 @@
   * Mysql
   * Hbase
 * Observation
-  * Http Observation
+  * [HttpObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Observation)
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-Observation)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
   * RMQ
   * Mysql
   * Hbase
+  * [HttpIndirectObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Indirect-Observation)
