@@ -1,4 +1,4 @@
-* Testing Philosophy
+* [Testing Philosophy](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Testing-Philosophy)
 * [Set up](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Usability)
 * [Defining a Test Specification](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Test-Specification)
 * Indirect Inputs
