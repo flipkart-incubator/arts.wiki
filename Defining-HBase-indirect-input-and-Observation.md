@@ -12,7 +12,7 @@ The page describes the data that you will be loading into the Hbase :
 	"rows": [{
 		"rowKey": "<key>",
 		"data": {
-			"d": {                                 //column family
+			"d": {                                 //d could replace a column family name
 				"r": "<value>"                 // qualifier value
 			}
 		}
