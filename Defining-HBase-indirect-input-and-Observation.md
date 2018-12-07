@@ -5,14 +5,14 @@ The page describes the data that you will be loading into the Hbase :
 	"connectionType": "REMOTE",
 	"tableName": " name ",  
 	"hbaseSiteConfig": {
-		"hbase.zookeeper.quorum": "<IP>",                  //Zookeeper host server IP 
+		"hbase.zookeeper.quorum": "<IP>",                    //Zookeeper host server IP 
 		"hbase.zookeeper.property.clientPort": "<Port>",     //Zookeeper host server Port 
-		"hbase.rootdir": "<file:///path>"                 // a temp file path for hbase data dir
+		"hbase.rootdir": "<file:///path>"                   // a temp file path for hbase data dir
 	},
 	"rows": [{
 		"rowKey": "<key>",
 		"data": {
-			"d": {                                 //d could replace a column family name
+			"<Col Family name>": {                   //column family name
 				"r": "<value>"                 // qualifier value
 			}
 		}
