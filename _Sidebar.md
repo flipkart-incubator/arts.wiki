@@ -8,7 +8,7 @@
   * Kafka
   * RMQ
   * Mysql
-  * Hbase
+  * [Hbase](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-HBase-indirect-input)
 * Observation
   * [HttpObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Observation)
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-Observation)
