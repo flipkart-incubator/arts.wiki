@@ -13,7 +13,7 @@ The page describes the data that you will be loading into the Hbase :
 		"rowKey": "<key>",
 		"data": {
 			"<Col Family name>": {                   //column family name
-				"r": "<value>"                 // "qualifierKey":"qualifierValue"
+				"Key": "<value>"                 // "qualifierKey":"qualifierValue"
 			}
 		}
 	}]
