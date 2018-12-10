@@ -6,7 +6,7 @@
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-indirect-input)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
-  * RMQ
+  * [RMQ](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/RMQ)
   * Mysql
   * [Hbase](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-HBase-indirect-input-and-Observation)
 * Observation
@@ -14,7 +14,7 @@
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-Observation)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
-  * RMQ
+  * [RMQ](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/RMQ)
   * Mysql
   * [Hbase](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-HBase-indirect-input-and-Observation)
   * [HttpIndirectObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Indirect-Observation)
