@@ -15,6 +15,7 @@ The page describes the data that you will be loading into elastic search.
          "mappingFile": "file.json", //relative path 
          "documents": [
            {
+                "_id" : <id of your document> // this is mandatory otherwise issue while loading
     	         //document structure
            
            } ]
