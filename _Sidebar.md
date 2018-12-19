@@ -19,3 +19,6 @@
   * Mysql
   * [Hbase](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-HBase-indirect-input-and-Observation)
   * [HttpIndirectObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Indirect-Observation)
+
+* Misc
+  * [Chain Tests] https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Chain-Tests
