@@ -1,6 +1,7 @@
 * [Testing Philosophy](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Testing-Philosophy)
 * [Set up](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Usability)
 * [Defining a Test Specification](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Test-Specification)
+* [Defining Direct Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Direct-Input)
 * Indirect Inputs
   * [Http Indirect Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Http-Indirect-Input)
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-indirect-input)
