@@ -8,7 +8,7 @@
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
   * [RMQ](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/RMQ)
-  * Mysql(https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Mysql-Indirect-Inputs)
+  * [Mysql](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Mysql-Indirect-Inputs)
   * [Hbase](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-HBase-indirect-input-and-Observation)
 * Observation
   * [HttpObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Observation)
