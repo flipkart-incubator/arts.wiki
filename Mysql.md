@@ -1,7 +1,7 @@
 * The mysql inputs and observations can either use localhost mysql or an in-memory database.
 * A new database with the given name will be created at the start of each test. If the database already exists, it will be dropped and re-created.
 * In order to create the tables, one can add the create table syntax as a part of the indirect mysql inputs. If you use hibernate, you can set the hibernate.hbm2ddl.auto property to auto create the entities.
-* Following are the sample inputs and observations :- 
+* Following are the sample inputs:-
 
 
       {
@@ -17,21 +17,4 @@
            ],
            "tablesData": {},
            "connectionType": "LOCALHOST"
-      }
-
-
-      {
-          "name": "mysqlObservation",
-          "databaseName": "database_name",
-          "connectionType": "LOCALHOST",
-          "data": {
-            "table1": [
-              {
-                "id": "1",
-                "column1": "value1",
-                "column2": "value2",
-                "column3": "value3"
-              }
-            ]
-          }
       }
