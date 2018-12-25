@@ -11,7 +11,7 @@ The above file contains a sample of how you can load the data into Redis. Curren
   "indirectInputs": [
     {
       "name": "redisIndirectInput",
-      "clusterType": "SENTINEL",
+      "clusterType": "SENTINEL", <SENTINEL/SINGLE_HOST>
       "masterName": "master",
       "dbToDSMap": {
         "7": {
