@@ -3,12 +3,12 @@
 		"indirectInputs": [{
 			"name": "aerospikeIndirectInput",
 			"data": {
-				"namespace": "dsp-santa",
-				"host": "172.28.128.4",
-				"port": 3000,
-				"set": "olm",
+				"namespace": "namespace name", // eg : dsp-santa
+				"host": "host IP", // stage IP on which aerospike is running 
+				"port": port number, // port on whcih aerospike is running
+				"set": "set name", // eg : olm
 				"records": [{
-					"key1": {
+					"key1": {  // primary key will be user id or listing id
 						"bin1": "String1",
 						"bin2": "String2"
 					}
