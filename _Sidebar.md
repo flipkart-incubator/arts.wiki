@@ -10,6 +10,7 @@
   * [RMQ](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/RMQ)
   * [Mysql](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Mysql-Indirect-Inputs)
   * [Hbase](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-HBase-indirect-input-and-Observation)
+  * [Aerospike](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Aerospike-Indirect-Input-and-Observation)
 * Observation
   * [HttpObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Observation)
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-Observation)
