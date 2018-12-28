@@ -13,7 +13,7 @@
 						"bin2": "String2"
 					}
 				}, {
-					"key2": {
+					"key2": { // another user id or listing id
 						"bin1": "String3",
 						"bin2": "String4"
 					}
