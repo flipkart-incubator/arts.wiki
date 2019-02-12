@@ -1,6 +1,6 @@
 This page is intended to provide guidance on building indirect input for Hazelcast in embedded mode as well as client mode.
 
-**** Server mode ****
+**** Server mode
 When using hazelcast indirect input in server mode , it will create a hazelcast instance and set its discovery via zookeeper which will be spawned in local, so in order to enable any service to use this hazelcast, the service yaml should point to local zookeeper for hazelcast data store.  
 
 Hazelcast indirectInput for client server mode.
