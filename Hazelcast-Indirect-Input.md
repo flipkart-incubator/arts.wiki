@@ -1,5 +1,6 @@
 This page is intended to provide guidance on building indirect input for Hazelcast in embedded mode as well as client mode
 
+Hazelcast indirectInput for client server mode.
 ````
     {
       "name": "serverhzIndirectInput",
@@ -21,6 +22,7 @@ This page is intended to provide guidance on building indirect input for Hazelca
     }
 
 ````
+
 
 
 
