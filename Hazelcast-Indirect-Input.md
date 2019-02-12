@@ -22,6 +22,10 @@ Hazelcast indirectInput for client server mode.
     }
 
 ````
+* Group identifies the group name of hazelcast instances.
+* User identifies the user name to access a given group or cluster of hazelcast instances.
+* Password should be the password for the above user
+* Maps contains the map of the MapName to the data required to load data into that map, in above case "testMap" depicts the hazelcasr mapname , mapdata depicts data to be loaded into testMap, KeyClass identifies class name of key where as value identifies class name of value  
 
 
 
