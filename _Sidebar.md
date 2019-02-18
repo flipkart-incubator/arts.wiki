@@ -5,7 +5,7 @@
 * Indirect Inputs
   * [Http Indirect Input](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Http-Indirect-Input)
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-indirect-input)
-  * Solr
+  * [Solr](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Solr-Indirect-Input)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * [Hazelcast](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Hazelcast-Indirect-Input)
   * Kafka
