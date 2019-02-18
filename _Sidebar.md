@@ -16,7 +16,7 @@
 * Observation
   * [HttpObservation](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Http-Observation)
   * [Elastic Search](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Defining-Elastic-Search-Observation)
-  * Solr
+  * [Solr](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Solr-Observation)
   * [Redis](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Redis-Indirect-Input-and-Observation)
   * Kafka
   * Hazelcast
