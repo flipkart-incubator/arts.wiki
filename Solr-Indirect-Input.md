@@ -9,7 +9,7 @@ The page describes the data to be loaded into the solr
           "solrConfigFiles":"relative path",
           "uniqueKey":"unique key",
           "documents":[
-            //list of documents
+            //list of documents to be indexed
           ]
         }
     }
