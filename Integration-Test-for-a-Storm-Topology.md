@@ -30,7 +30,5 @@ service_client_config:  #replaced with a mock server 7777
   port: 7777
 ```
 
-  * Create a class under test directory called SchedulingTopology that implements TestableTopology
-
 
 
