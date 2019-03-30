@@ -10,7 +10,7 @@ topologyBuilder.setSpout(name, wrapSpout(kafkaSpout),parallelism);
 
 * Create an IntegrationTest class for your Topology. See the below code to see the collaborations between StormTestOrchestrator, PnPTestableTopology, WrappedSpoutBuilder.
 ```
-public class SchedulingTopologyIT {
+public class MyTopologyIT {
 
     /**
      * builder to wrap the original spouts.
