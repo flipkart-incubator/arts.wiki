@@ -1,5 +1,5 @@
 * Changes in builder
-  * add method wrapSpout in your topologySpecific builder and use that to set your spout.
+  * add method wrapSpout in your topologySpecific builder and use that to set your spout. Example code below
 ```
 protected BaseRichSpout wrapSpout(BaseRichSpout baseRichSpout){
         return baseRichSpout;
@@ -15,7 +15,7 @@ public class SchedulingTopologyIT {
     /**
      * builder to wrap the original spouts.
      */
-    class WrappedSpoutBuilder extends SchedulingTopologyBuilder {
+    class WrappedSpoutBuilder extends MyTopologyBuilder {
 
         private final StormTestOrchestrator stormTestOrchestrator;
         private int tuplesToBeEmitted;
@@ -33,7 +33,7 @@ public class SchedulingTopologyIT {
 
     @BeforeClass
     public void setUpToplogy() {
-        PnPTestableTopology<SmiSchedulingTopologyConfig, SchedulingTopologyBuilder> pnPTestableTopology = new PnPTestableTopology<>("scheduling-topology-config.yml", SmiSchedulingTopologyConfig.class);
+        PnPTestableTopology<MyTopologyConfig, MyTopologyBuilder> pnPTestableTopology = new PnPTestableTopology<>("my-topology-config.yml", MyTopologyBuilder.class);
         StormTestOrchestrator stormTestOrchestrator = new StormTestOrchestrator(pnPTestableTopology);
         pnPTestableTopology.setBuilder(new WrappedSpoutBuilder(stormTestOrchestrator, 1));
     }
