@@ -9,7 +9,7 @@ This document walks through step by step process in creating an Integration test
     <version>2.4</version>
 </dependency>
 ```
-  * Create a config file that corresponds to the topology and replace all external endpoints. A minimal sample is given below for example. This will make sure you are essentially testing the topology in **isolation**. It's a good practice to place the prepared config file in test resources directory.
+  * Create a config file that corresponds to the topology and replace all external endpoints. A minimal sample is given below for example. This will make sure you are essentially testing the topology in **isolation**. It's better to place the prepared config file in test resources directory.
 ```
 name: "your-topology-name"
 kafka_spout_config:
