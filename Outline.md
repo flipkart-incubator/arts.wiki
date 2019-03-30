@@ -10,14 +10,6 @@ topologyBuilder.setSpout(name, wrapSpout(kafkaSpout),parallelism);
 
 * Create an IntegrationTest class for your Topology
 ```
-package flipkart.pnp.smi.scheduling.topology.integration.tests;
-
-import com.flipkart.component.testing.orchestrators.StormTestOrchestrator;
-import flipkart.pnp.smi.scheduling.topology.SchedulingTopologyBuilder;
-import flipkart.pnp.smi.scheduling.topology.config.SmiSchedulingTopologyConfig;
-import org.apache.storm.topology.base.BaseRichSpout;
-import org.junit.BeforeClass;
-
 public class SchedulingTopologyIT {
 
     /**
