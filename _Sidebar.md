@@ -28,5 +28,5 @@
 * Misc
   * [Chain Tests](https://github.fkinternal.com/Flipkart/component-blackbox-testing/wiki/Chain-Tests)
 * Testing a storm Topology
-  * [Prerequisites] (http://localhost:4567/Integration-Test-for-a-Storm-Topology)
-  * [Outline] (http://localhost:4567/Outline)
+  * [Prerequisites](http://localhost:4567/Integration-Test-for-a-Storm-Topology)
+  * [Outline](http://localhost:4567/Outline)
