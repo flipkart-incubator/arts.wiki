@@ -1,5 +1,4 @@
 This document walks through step by step process in creating an Integration test for a topology.
-Here am taking through an example of a PnP topology called SMI SchedulingTopology.
 
 * PreRequisties
   * Add dependency on component-testing library
@@ -12,7 +11,7 @@ Here am taking through an example of a PnP topology called SMI SchedulingTopolog
 ```
   * Create a config file that corresponds to the topology and replace all external endpoints. A minimal sample is given below for example. This will make sure you are essentially testing the topology in **isolation**. It's a good practice to place the prepared config file in test resources directory.
 ```
-name: "smi-scheduling-topology"
+name: "your-topology-name"
 kafka_spout_config:
   name: "kafka-spout"
   bootstrap_servers: "localhost:9092" # replaced in memory kafka
